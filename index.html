@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title></title>
+</head>
+<style>
+    #Clubinf{
+        padding: 50px;
+        text-align: center;
+        background-color: bisque;
+        width: 800px;
+        height: 700px;
+        border: groove #85807d;
+        border-radius: 5px;
+    }
+    .select{
+        padding: 10px;
+        font-size: 25px;
+    }
+    #club{
+        border-radius: 10px;
+    }
+    label{
+        background-color: #85807d;
+        padding: 7px;
+        border-radius: 5px;
+        font-size: 30px;
+        font-weight: bold;
+        width: 100px;
+    }
+    #generate{
+        background-color: #85807d;
+        border: groove ;
+        border-radius: 5px;
+    }
+    body{
+        background-color: #cfc4a7;
+        padding: 50px;
+        margin-left: 300px;
+    }
+    #strings{
+        font-size: 20px;
+        background-color: #deb9a2;
+        padding: 10px;
+    }
+</style>
+<body>
+    <div id="Clubinf">
+    <h1>School Club Info</h1>
+
+    <br><br>
+    <!--select clubs form-->
+    <div class="select">
+    <label for="Club">Clubs:</label>
+    <br><br>
+        <select id="club" name="club">
+            <option value="NA">Choose a club</option>
+            <option value="Math">Math Guild(Omg)</option>
+            <option value="SS">Social Science Club</option>
+            <option value="Glee">Glee club</option>
+            <option value="Dance">Dance club</option>
+            <option value="vb">Volleyball</option>
+            <option value="bb">Basketball</option>
+            <option value="sci">Science Club</option>
+            <option value="march">Marching band</option>
+            <option value="com">Communication arts club</option>
+            <option value="coc">COCC</option>
+        </select>
+    </div>
+    <br>
+    <!--button to generate message-->
+    <button id="generate" py-click= "Show_info">Show club info</button>
+    <br><br>
+    <pre type="text" id="strings"></pre>
+    <script type="py" src="main.py"></script>
+    </div>
+</body>
+</html>
